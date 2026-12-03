@@ -1,7 +1,7 @@
 # 100% Save for VIctory (converted from PS5)
 
 A **100% completion** save for the Xbox Series build running under
-[VIctory](https://github.com/Marvisak/VIctory) and its forks (VIctory-NVIDIA and others), on Windows.
+VIctory and its forks (VIctory-NVIDIA and others), on Windows.
 
 This is the **first working PS5 → Xbox/VIctory save conversion**: the PS5 save was converted
 into the Xbox save format, then loaded and re-saved by the game itself under VIctory.
