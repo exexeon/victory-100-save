@@ -18,6 +18,11 @@ game expects) and then loaded and re-saved by the game itself under VIctory.
 - Both slots were written by the game itself after loading the converted save, so they pass all
   of its own integrity checks.
 
+> [!NOTE]
+> **The name shown in the load menu may not match.** The game can list these slots under a
+> different, default save name rather than "The End of the Road". That's expected: just load the
+> slot, and the 100% progress is there.
+
 ## Install
 
 1. Close VIctory.
