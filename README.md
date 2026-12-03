@@ -34,6 +34,13 @@ game expects) and then loaded and re-saved by the game itself under VIctory.
    (This replaces your own `SARC0000` / `SARC0015` slots if you have them - back up first.)
 4. Start VIctory and load **The End of the Road**.
 
+> [!NOTE]
+> **Your save folder may be different.** The path above is VIctory's default. Forks, other
+> launchers, a custom data folder (for example `VICTORY_DATA_DIR`, or `data_dir` in a config file)
+> or another Windows user can all put saves somewhere else. If the folder isn't there, start the
+> game once, save, and copy the slots next to the save folder it creates. Inside each `SARC…`
+> folder, the files `0` and `1` are the save itself.
+
 Leonida / mandy (a VIctory descendant) uses the same format under
 `%LOCALAPPDATA%\leonida\data\7952987A\saves\`.
 
