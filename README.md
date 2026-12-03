@@ -3,9 +3,8 @@
 A **100% completion** save for the Xbox Series build running under
 [VIctory](https://github.com/Marvisak/VIctory) and its forks (VIctory-NVIDIA and others), on Windows.
 
-This is the **first working PS5 → Xbox/VIctory save conversion**: a decrypted PS5 save was
-re-packed into the Xbox save container (compressed, encrypted and checksummed the way the
-game expects) and then loaded and re-saved by the game itself under VIctory.
+This is the **first working PS5 → Xbox/VIctory save conversion**: the PS5 save was converted
+into the Xbox save format, then loaded and re-saved by the game itself under VIctory.
 
 ## What's in it
 
